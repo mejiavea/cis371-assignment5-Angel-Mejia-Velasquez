@@ -1,17 +1,16 @@
 <template>
   <div class="froth">
     <div
-      v-for=" in 5"
+      v-for="foam in 5"
+      :key="foam"
       class="foam"
-      :style="{ backgroundColor: beverageStore.currentCreamer?.color }"
+      :style="{ backgroundColor: color }"
     ></div>
   </div>
 </template>
 
 <script setup lang="ts">
-import { useBeverageStore } from "../stores/beverageStore";
-
-const beverageStore = useBeverageStore();
+defineProps<{ color: string }>();
 </script>
 <style lang="scss" scoped>
 .froth {
@@ -25,7 +24,6 @@ const beverageStore = useBeverageStore();
 }
 .foam {
   display: block;
-  background: #e4e0d2;
   border-radius: 30px;
   height: 40px;
   width: 40px;

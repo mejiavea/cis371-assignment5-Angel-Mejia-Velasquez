@@ -10,7 +10,7 @@
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
-    "firebase": "^11.6.0",
+    "firebase": "^11.10.0",
     "pinia": "^3.0.1",
     "pinia-plugin-persistedstate": "^4.2.0",
     "vue": "^3.4.19"
@@ -27,5 +27,18 @@
     "typescript": "^5.2.2",
     "vite": "^6.2.3",
     "vue-tsc": "^2.2.8"
-  }
+  },
+  "description": "Hello students! For detailed instructions and requirements regarding this project, please click on the link below:",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mejiavea/cis371-assignment5-Angel-Mejia-Velasquez.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mejiavea/cis371-assignment5-Angel-Mejia-Velasquez/issues"
+  },
+  "homepage": "https://github.com/mejiavea/cis371-assignment5-Angel-Mejia-Velasquez#readme"
 }
